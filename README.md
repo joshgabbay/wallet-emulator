@@ -12,6 +12,17 @@ HTML, CSS and JavaScript could get to a native iOS app.
 > This project isn't affiliated with, or endorsed by, Apple, Ticketmaster, or any artist or venue. Their names and logos
 > belong to them.
 
+## See it in action
+
+<p align="center"><img src="docs/demo.gif" width="300" alt="Swiping between three sample cards, then opening the editor, changing the event name and saving it"></p>
+
+| Cards | Editor | After saving |
+|---|---|---|
+| <img src="docs/cards.png" width="250" alt="A sample card with a large SAMPLE mark across it"> | <img src="docs/editor.png" width="250" alt="The editor, with a field for each detail on the card"> | <img src="docs/edited.png" width="250" alt="The same sample card showing the new event name"> |
+
+The recording and screenshots use made-up events. For these pictures, the cards' branding was swapped for plain colors and
+a SAMPLE mark was added, so they look different from the cards in the code. The layout, swiping and editor are the real app.
+
 ## What it does
 
 - **Swipeable cards.** One card per screen, with dots that follow your position.
@@ -50,6 +61,7 @@ The fix was to put the editor and the cards in one page, so both always use the 
 | `edit.html` | Forwards the old editor address to the app |
 | `icon.png`, `icon_flat.png` | Home screen icons |
 | `CONTEXT.md` | Developer notes |
+| `docs/` | The pictures in this README |
 
 ## Status
 
